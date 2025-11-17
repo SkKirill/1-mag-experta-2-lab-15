@@ -6,7 +6,7 @@ class Structure(Fact):
     items = Field(list, default=list)
 
 class Operation(Fact):
-    """Операция: op может быть 'push','pop','enqueue','dequeue'"""
+    """Операция: op может быть 'push','pop','enqueue','dequeue' и т.д."""
     op = Field(str, mandatory=True)
     value = Field(object, default=None)
 
