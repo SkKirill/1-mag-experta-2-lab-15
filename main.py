@@ -24,12 +24,13 @@ def main():
     engine.reset()
     engine.declare(Structure(type=type_struct, items=structure_obj.items))
 
-    print("Введите команды: command [? val]")
     while True:
         try:
             if type_struct == StructureType.STACK.value:
+                print(f"Введите команды: command [? val] возможные значения: {[cmd.value for cmd in StackMethods]}")
                 cmd = validate_input_command(StackMethods).split()
             else:
+                print(f"Введите команды: command [? val] перечень: {[cmd.value for cmd in QueueMethods]}")
                 cmd = validate_input_command(QueueMethods).split()
 
             if cmd[0] in [StackMethods.PUSH.value, QueueMethods.ENQUEUE.value] and len(cmd) != 2:

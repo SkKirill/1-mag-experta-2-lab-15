@@ -1,9 +1,11 @@
 ﻿from enum import Enum
 
+
 # Типы структур
 class StructureType(Enum):
     STACK = "stack"
     QUEUE = "queue"
+
 
 # Методы стека
 class StackMethods(Enum):
@@ -15,6 +17,7 @@ class StackMethods(Enum):
     IS_EMPTY_STACK = "is_empty_stack"
     IS_FULL_STACK = "is_full_stack"
     PRINT_STACK = "print_stack"
+
 
 # Методы очереди
 class QueueMethods(Enum):
